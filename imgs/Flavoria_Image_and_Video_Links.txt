@@ -1,0 +1,39 @@
+FLAVORIA RESTAURANT
+روابط الصور والفيديوهات
+
+رابط الفيديو:
+https://videos.pexels.com/video-files/36805137/15595998_1920_1080_50fps.mp4
+
+روابط الصور:
+
+1. صورة خلفية الموقع (Hero):
+https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1800&q=85
+
+2. صورة المطعم:
+https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=85
+
+3. صورة المكرونة:
+https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=900&q=85
+
+4. صورة البيتزا:
+https://images.unsplash.com/photo-1579751626657-72bc17010498?auto=format&fit=crop&w=900&q=85
+
+5. صورة الأكل:
+https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=900&q=85
+
+روابط الصور بالحجم الكبير:
+
+1. صورة المطعم:
+https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1600&q=90
+
+2. صورة المكرونة:
+https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=1600&q=90
+
+3. صورة البيتزا:
+https://images.unsplash.com/photo-1579751626657-72bc17010498?auto=format&fit=crop&w=1600&q=90
+
+4. صورة الأكل:
+https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=1600&q=90
+
+ملحوظة:
+قد توجد صور إضافية لقائمة الطعام داخل ملف script.js، ولم تكن ضمن ملف HTML المرفوع.
